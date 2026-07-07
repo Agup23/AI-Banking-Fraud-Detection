@@ -111,3 +111,14 @@ Limitations of AI
 * May incorrectly flag legitimate transactions (false positives).
 * May miss fraudulent transactions (false negatives).
 * Human oversight is still important for high-risk decisions.
+Implementation Flow:
+Stage 1-
+Insert card statements into the VDB
+Stage 2-
+Ask the question of fraud or not
+Stage 3-
+Question will be run against VDB and relevant card transactions for that customer will be retreived
+Stage 4-
+Combine cards transactions with the user question sent to ollama + llama3- get intelligent response
+Stage 5-
+Conclude whether this is fraud or not
