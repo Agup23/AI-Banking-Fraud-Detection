@@ -122,3 +122,19 @@ Stage 4-
 Combine cards transactions with the user question sent to ollama + llama3- get intelligent response
 Stage 5-
 Conclude whether this is fraud or not
+
+## Current Status
+
+- Environment setup completed.
+- PDF extraction completed.
+- ChromaDB integration completed.
+- Transaction retrieval completed.
+- Llama 3 integration completed.
+- Initial end-to-end prototype successfully tested.
+
+## Future Improvements
+
+- Support multiple customers.
+- Improve fraud scoring.
+- Test additional bank statement formats.
+- Evaluate model accuracy.
